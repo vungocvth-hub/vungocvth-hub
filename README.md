@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Ngoc 👋
 
-<!--
-**vungocvth-hub/vungocvth-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business Information Systems student at the **University of Wollongong**, looking for an **internship** in IT / business systems.
 
-Here are some ideas to get you started:
+I like turning everyday problems into simple, working software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills
+- **Languages:** Python, SQL (MySQL), HTML, CSS, JavaScript
+- **Concepts:** OOP, database design & normalisation
+- **Also:** networking fundamentals, MATLAB, Git
+
+### 📂 Projects
+| Project | What it does | Tech |
+|---|---|---|
+| [Expense Tracker](https://github.com/vungocvth-hub/expense-tracker) | Command-line app to log, categorise and summarise spending, saved to CSV | Python, CSV |
+
+### 🌏 Languages
+Vietnamese (native) · English · French (B1)
+
+### 📫 Contact
+Email: vungocvth@gmail.com
